@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Weather" />
+    <title>Document</title>
+    <!--========================== favicon========================= -->
+    <link rel="icon" type="image/x-icon" href="./assets/imgs/logo@2x.png" />
+    <!--========================== font Titillium========================= -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!--========================== Font-awesome Icons========================= -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!--========================== Bootstrap css========================= -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <!--========================== main css========================= -->
+    <link rel="stylesheet" href="./assets/css/all.css" />
+  </head>
+  <body class="" data-bs-target="#navId" data-bs-spy="scroll">
+    <!--========================== NavBar========================= -->
+    <nav id="navBarId" class="navbar navbar-expand-lg">
+      <div class="container p-5">
+        <div class="logo-wrapper d-flex">
+          <img
+            src="./assets/imgs/logo@2x.png"
+            width="64px"
+            height="38px"
+            alt="logo"
+          />
+          <div class="logo-content d-flex flex-column ms-3">
+            <a class="fw-bold d-inline-block text-white" href="#">Weather</a>
+            <a class="fw-bold d-inline-block fs-10 tagline" href="#"
+              >tagline goes here</a
+            >
+          </div>
+        </div>
+        <button
+          class="navbar-toggler navbar-dark"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-2">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">News</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Live cameras</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Photos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Link</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link"  id="contactPage">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!--========================== Hero========================= -->
+    <section id="home">
+      <div class="hero-wrapper">
+        <div class="bg-hero">
+          <div class="container">
+            <form
+              action=""
+              class="d-flex position-relative mb-70"
+              id="locationForm"
+            >
+              <input
+                type="text"
+                class="form-control locate"
+                id="locationInput"
+                name="locationInput"
+                placeholder="Find your location..."
+              />
+              <button type="submit" class="find">Find</button>
+            </form>
+          </div>
+        </div>
+        <div class="Weather-wrapper">
+          <div class="container">
+            <div class="row Weather-cards">
+              <div class="col-lg-4 current-card">
+                <div class="current-details">
+                  <div
+                    class="header-wrapper fs-14 p-2 d-flex justify-content-between"
+                  >
+                    <p id="currentToday"></p>
+                    <p id="currentMonth"></p>
+                  </div>
+                  <div class="current-body-card py-30 px-20">
+                    <p class="subtitle fs-18" id="currentLocation"></p>
+                    <div class="img-wrapper mb-2 d-md-flex gap-2">
+                      <h1 class="text-white fs-90 fw-bold"></h1>
+                      <img width="100px" id="currentImage" />
+                    </div>
+                    <p class="state-climate" id="stateClimate"></p>
+                    <div class="icon-wrapper d-flex gap-4 mt-2">
+                      <p class="subtitle fs-14">
+                        <i class="fa-solid fa-umbrella me-1 subtitle"></i> 20%
+                      </p>
+                      <p class="subtitle fs-14">
+                        <i class="fa-solid fa-wind me-1 subtitle"></i> 18km/h
+                      </p>
+                      <p class="subtitle fs-14">
+                        <i class="fa-solid fa-compass me-1 subtitle"></i> East
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 next-card">
+                <div class="next-details">
+                  <div class="header-wrapper fs-14 p-2 text-center">
+                    <p id="nextToday"></p>
+                  </div>
+                  <div
+                    class="next-body-card py-50 px-20 d-flex flex-column align-items-center gap-4"
+                  >
+                    <div class="img-wrapper">
+                      <img id="nextImage" width="48px" height="48px" />
+                    </div>
+                    <div class="content">
+                      <h1
+                        class="text-white fs-18 fw-bold text-center"
+                        id="maxNextDegree"
+                      ></h1>
+                      <p class="subtitle text-center"></p>
+                    </div>
+                    <p class="state-climate" id="nextStateClimate"></p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 future-card">
+                <div class="future-details">
+                  <div class="header-wrapper fs-14 p-2 text-center">
+                    <p id="futureToday"></p>
+                  </div>
+                  <div
+                    class="future-body-card py-50 px-20 d-flex flex-column align-items-center gap-4"
+                  >
+                    <div class="img-wrapper">
+                      <img id="futureImage" width="48px" height="48px" alt="" />
+                    </div>
+                    <div class="content">
+                      <h1
+                        class="text-white fs-18 fw-bold text-center"
+                        id="maxfutureDegree"
+                      ></h1>
+                      <p class="subtitle text-center"></p>
+                    </div>
+                    <p class="state-climate" id="futureStateClimate"></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <footer class="py-50 footer-card">
+        <div class="container">
+          <div class="foot-body d-flex justify-content-between flex-wrap">
+            <form
+              action=""
+              method="post"
+              class="d-flex position-relative mb-3 col-12 col-lg-8"
+            >
+              <input
+                type="text"
+                class="form-control locate"
+                id="subscribeInput"
+                placeholder="Enter your email to subscribe..."
+              />
+              <a href="#"><button type="button" class="find text-capitalize">
+                subscribe
+              </button></a>
+            </form>
+            <div
+              class="social d-flex gap-1 justify-content-start col-12 col-lg-2"
+            >
+              <a
+                class="icon-wrapper d-flex justify-content-center align-items-center"
+                href="#"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+              <a
+                class="icon-wrapper d-flex justify-content-center align-items-center"
+                href="#"
+                ><i class="fa-brands fa-twitter"></i
+              ></a>
+              <a
+                class="icon-wrapper d-flex justify-content-center align-items-center"
+                href="#"
+                ><i class="fa-brands fa-google-plus-g"></i
+              ></a>
+              <a
+                class="icon-wrapper d-flex justify-content-center align-items-center"
+                href="#"
+                ><i class="fa-brands fa-pinterest"></i
+              ></a>
+            </div>
+          </div>
+          <p class="subtitle fs-14 mt-3">
+            Copyright 2014 Company name. Designed by Themezy. All rights
+            reserved
+          </p>
+        </div>
+      </footer>
+    </section>
+
+    <!--========================== Bootstrap js========================= -->
+    <script src="./assets/js/bootstrap.bundle.min.js"></script>
+    <!--========================== main js========================= -->
+    <script src="./assets/js/index.js"></script>
+  </body>
+</html>

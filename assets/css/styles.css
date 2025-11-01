@@ -1,0 +1,195 @@
+/* ========================== NavBar==============================*/
+.navbar {
+  background-color: var(--nav-color);
+}
+
+.logo-wrapper .logo-content .tagline {
+  color: var(--sub-title);
+}
+
+.navbar-expand-lg .navbar-nav .nav-link {
+  color: #fff;
+  font-size: 14px;
+  border: 2px solid transparent;
+  border-radius: 32px;
+  transition: all 0.3s ease;
+  padding: 4px 24px;
+}
+
+.navbar .nav-link.active,
+.navbar .nav-link:hover {
+  color: var(--main-color);
+  border-color: var(--main-color);
+  border-radius: 32px;
+}
+
+/* ==========================Hero==============================*/
+
+.bg-hero {
+  padding: 70px 0;
+  height: 50vh ;
+  background: url(../imgs/banner.png) no-repeat left / cover;
+}
+
+.find {
+  border-radius: 32px;
+  padding: 12px 40px;
+  background-color: var(--main-color);
+  color: #fff;
+  border: none;
+  position: absolute;
+  right: 6px;
+  top: 6px;
+  bottom: 6px;
+}
+
+.locate{
+  border-color: transparent;
+  border-radius: 32px;
+  padding: 20px;
+}
+
+/* ==========================Weather-wrapper====================================== */
+
+.Weather-wrapper {
+  padding-bottom: 50px;
+  margin-top: -120px;
+}
+
+.Weather-wrapper .current-card .header-wrapper,
+.future-card .header-wrapper {
+  background-color: #2d303d;
+  color: var(--sub-title);
+}
+
+.Weather-wrapper .current-card,
+.future-card {
+  background-color: #323544;
+}
+
+.Weather-wrapper .next-card .header-wrapper {
+  background-color: #222531;
+  color: var(--sub-title);
+}
+
+.Weather-wrapper .next-card {
+  background-color: var(--foot-color);
+}
+
+.current-card,
+.current-card .header-wrapper {
+  border-top-left-radius: 10px;
+}
+.current-card {
+  border-bottom-left-radius: 10px;
+}
+
+.future-card,
+.future-card .header-wrapper {
+  border-top-right-radius: 10px;
+}
+.future-card {
+  border-bottom-right-radius: 10px;
+}
+.state-climate {
+  color: var(--main-color);
+  font-size: 14px;
+}
+
+.Weather-wrapper .row > * {
+  padding: 0;
+}
+
+
+/* =====================================footer================================== */
+
+
+.footer-card{
+    background-color: var(--foot-color);
+}
+
+
+
+.foot-body .social .icon-wrapper{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #1e202b;
+    color: var(--main-color);
+    transition: all .2s ease-in-out;
+}
+
+.foot-body .social .icon-wrapper:hover{
+    background-color:var(--main-color) ;
+    color: #fff;
+}
+
+
+
+
+
+/* ============================================contact===================================== */
+
+
+.breadcrumb-wrapper{
+background-color:var(--foot-color);
+margin-bottom: 0;
+border-radius: 40px;
+padding: 20px 30px;
+}
+
+.breadcrumb-item a{
+  color: #bfc1c8;
+}
+
+.breadcrumb-item a:hover{
+  text-decoration: underline;
+}
+
+.breadcrumb-item+.breadcrumb-item::before {
+    color: white;
+}
+
+.contact-card{
+  border-radius: 10px;
+  overflow: hidden;
+}
+.contact-card iframe{
+  min-height: 220px;
+  display: block;
+}
+.contact-card .contact-footer{
+  background-color: var(--foot-color);
+}
+
+.inputUser{
+  border-color: rgba(255, 255, 255, 0.4) ;
+  border-radius: 32px;
+  padding: 15px;
+  transition: all .2s ease-in-out;
+}
+
+.inputUser:hover{
+  border-color: var(--main-color) ;
+}
+.inputUser:focus {
+  color: #495057;
+  background-color: transparent;
+  border-color: var(--main-color);
+  outline: 0;
+  box-shadow: 0 0 0 0 transparent !important;
+}
+
+.messageText.form-control{
+  min-height: 150px;
+}
+
+
+.contact-form form button{
+  background-color: var(--main-color);
+  border: none;
+  border-radius: 32px;
+  padding: 10px 20px;
+  width: fit-content;
+  
+}

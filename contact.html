@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Weather" />
+    <title>Document</title>
+    <!--========================== favicon========================= -->
+    <link rel="icon" type="image/x-icon" href="./assets/imgs/logo@2x.png" />
+    <!--========================== font Titillium========================= -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!--========================== Font-awesome Icons========================= -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!--========================== Bootstrap css========================= -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <!--========================== main css========================= -->
+    <link rel="stylesheet" href="./assets/css/all.css" />
+  </head>
+  <body class="" data-bs-target="#navBarId" data-bs-spy="scroll">
+    <!--========================== NavBar========================= -->
+    <nav id="navBarId" class="navbar navbar-expand-lg">
+      <div class="container p-5">
+        <div class="logo-wrapper d-flex">
+          <img
+            src="./assets/imgs/logo@2x.png"
+            width="64px"
+            height="38px"
+            alt="logo"
+          />
+          <div class="logo-content d-flex flex-column ms-3">
+            <a class="fw-bold d-inline-block text-white" href="#"
+              >Company Name</a
+            >
+            <a class="fw-bold d-inline-block fs-10 tagline" href="#"
+              >tagline goes here</a
+            >
+          </div>
+        </div>
+        <button
+          class="navbar-toggler navbar-dark"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-2">
+            <li class="nav-item">
+              <a class="nav-link  homePage" aria-current="page" >Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">News</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Live cameras</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Photos</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Link</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!--========================== contact========================= -->
+    <section id="contact">
+      <div class="contact-wrapper">
+        <div class="container">
+          <div class="breadcrumb breadcrumb-wrapper">
+            <div style="--bs-breadcrumb-divider: '>'" aria-label="breadcrumb">
+              <ol class="breadcrumb m-0">
+                <li class="breadcrumb-item fs-13">
+                  <a class="homePage">Home</a>
+                </li>
+                <li
+                  class="breadcrumb-item fs-13 text-white text-capitalize active"
+                  aria-current="page"
+                >
+                  contact
+                </li>
+              </ol>
+            </div>
+          </div>
+          <div class="contact-body py-70 row justify-content-between g-4">
+            <div class="contact-card col-12 col-lg-4">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d211665.03327682408!2d-118.13186717848055!3d34.01137876069555!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1s2803%20Avenue%20Street%2C%20Los%20Angeles!5e0!3m2!1sar!2seg!4v1761968034710!5m2!1sar!2seg"
+                class="w-100"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+              <div class="contact-footer p-20 d-flex flex-column gap-2">
+                <div class="img-wrapper d-flex gap-3">
+                  <img
+                    src="./assets/imgs/icon-marker@2x.png"
+                    width="12px"
+                    height="19px"
+                    alt="icon-marker"
+                  />
+                  <div class="content">
+                    <p class="subtitle fs-14">Company Name INC.</p>
+                    <p class="subtitle fs-14">
+                      2803 Avenue Street, Los Angeles
+                    </p>
+                  </div>
+                </div>
+                <div class="wrapper d-flex gap-3">
+                  <div class="img-wrapper d-flex gap-2 align-items-center">
+                    <img
+                      src="./assets/imgs/icon-phone@2x.png"
+                      width="19px"
+                      height="19px"
+                      alt="icon-phone"
+                    />
+                    <div class="content">
+                      <a href="#" class="subtitle fs-14">+1 800 314 235</a>
+                    </div>
+                  </div>
+                  <div class="img-wrapper d-flex gap-2 align-items-center">
+                    <img
+                      src="./assets/imgs/icon-envelope@2x.png"
+                      width="16px"
+                      height="12px"
+                      alt="icon-icon-envelope"
+                    />
+                    <div class="content">
+                      <a href="#" class="subtitle fs-14"
+                        >contact@companyname.com</a
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="contact-form col-12 col-lg-6">
+              <h2 class="text-white mb-20">Contact us</h2>
+              <p class="subtitle fs-14 mb-14">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                Commodi consectetur inventore ducimus, facilis, numquam id
+                soluta omnis eius recusandae nesciunt vero repellat harum cum.
+                Nisi facilis odit hic, ipsum sed!
+              </p>
+              <form action="" method="post">
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <input type="text" class="form-control inputUser" id="userName" name="userName" placeholder="Your name...">
+                    </div>
+                    <div class="col-md-6">
+                        <input type="email" class="form-control inputUser" id="userEmail" name="userEmail" placeholder="Email Addresss...">
+                    </div>
+                    <div class="col-md-6">
+                        <input type="text" class="form-control inputUser" id="companyName" name="companyName" placeholder="Company name...">
+                    </div>
+                    <div class="col-md-6">
+                        <input type="url"  class="form-control inputUser" id="websiteName" name="websiteName" placeholder="Website...">
+                    </div>
+                    <div class="col-12">
+                        <textarea class="form-control inputUser messageText" id="messageArea" name="message" placeholder="Message..."></textarea>
+                    </div>
+                    <a href="#" class="text-end"><button type="button" class="text-capitalize text-white " >submit</button></a>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+      <footer class="py-50 footer-card">
+        <div class="container">
+          <div class="foot-body d-flex justify-content-between flex-wrap">
+            <form
+              action=""
+              method="post"
+              class="d-flex position-relative mb-3 col-12 col-lg-8"
+            >
+              <input
+                type="text"
+                class="form-control locate"
+                id="subscribeInput"
+                placeholder="Enter your email to subscribe..."
+              />
+              <a href="#"><button type="button" class="find text-capitalize">
+                subscribe
+              </button></a>
+            </form>
+            <div
+              class="social d-flex gap-1 justify-content-start col-12 col-lg-2"
+            >
+              <a
+                class="icon-wrapper d-flex justify-content-center align-items-center"
+                href="#"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+              <a
+                class="icon-wrapper d-flex justify-content-center align-items-center"
+                href="#"
+                ><i class="fa-brands fa-twitter"></i
+              ></a>
+              <a
+                class="icon-wrapper d-flex justify-content-center align-items-center"
+                href="#"
+                ><i class="fa-brands fa-google-plus-g"></i
+              ></a>
+              <a
+                class="icon-wrapper d-flex justify-content-center align-items-center"
+                href="#"
+                ><i class="fa-brands fa-pinterest"></i
+              ></a>
+            </div>
+          </div>
+          <p class="subtitle fs-14 mt-3">
+            Copyright 2014 Company name. Designed by Themezy. All rights
+            reserved
+          </p>
+        </div>
+      </footer>
+    </section>
+    <!--========================== Bootstrap js========================= -->
+    <script src="./assets/js/bootstrap.bundle.min.js"></script>
+    <!--========================== main js========================= -->
+    <script src="./assets/js/contact.js"></script>
+    
+  </body>
+</html>
